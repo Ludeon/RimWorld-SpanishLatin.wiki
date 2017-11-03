@@ -1,2 +1,11 @@
-Joywire = Alegrialambre   <br>
-Painstopper = Corta-dolor
+Joywire = Alegrialambre          <br>
+Painstopper = Corta-dolor        <br>
+Luciferium = Lucifero            <br>
+Penoxycyline = Penoxycilina      <br>
+High on Flake = Psiquita (Flaca) <br>
+High on Yayo = Psiquita (Yaya)   <br>
+High on Pekoe = Psiquita (Pekoa) <br>
+Smokeleaf = Viejo Toby           <br>
+Wake Up = Acelerón               <br>
+Go Juice = Goyo                  <br>
+Luciferium = Luciferio           <br>
