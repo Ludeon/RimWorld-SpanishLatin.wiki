@@ -1,6 +1,5 @@
 Joywire = Alegrialambre          <br>
 Painstopper = Corta-dolor        <br>
-Luciferium = Lucifero            <br>
 Penoxycyline = Penoxycilina      <br>
 High on Flake = Psiquita (Flaca) <br>
 High on Yayo = Psiquita (Yaya)   <br>
