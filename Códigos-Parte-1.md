@@ -42,13 +42,13 @@ _Él pasó varios años de su vida en diferentes mundos, ayudando a planetas men
 
 Si por el contrario el colono es femenino el juego mostrará el siguiente texto:
 
-_Como ingeniera autodidacta, Maria escapó de su moribundo mundo en un cohete que ella construyó por sí misma._
+_Como ingeniera autodidacta, María escapó de su moribundo mundo en un cohete que ella construyó por sí misma._
 _Ella pasó varios años de su vida en diferentes mundos, ayudando a planetas menos desarrollados a desarrollar tecnología de cohetes._
 
 **Nota:** En este caso en particular María y Luis son nombres generados al azar por mi, el juego dará cualquier nombre que genere el código: `[PAWN_nameDef]` 
 
 No todos los archivos aceptan ese tipo de codificación, hasta ahora los archivos en los que he trabajado que permiten usar este tipo de codificación son:
- **Backstories, DamageDef, InspirationsDef, MentalStateDef, ThoughDef, y TraitsDe.**
+ **Backstories, DamageDef, InspirationsDef, MentalStateDef, ThoughDef, y TraitsDef.**
 
 Teniendo esto en cuenta ya puedes trabajar en esos archivos, otra cosa a tener presente es que el uso de `{0_gender ? male : female}`
 no se limita únicamente al sexo de los colonos sino también puede dar género a los objetos que el caso particular del español no tenemos género neutro sino que todos nuestros objetos son o masculino o femenino y es bastante útil de usar pero eso lo explicaré en la parte 2. 
